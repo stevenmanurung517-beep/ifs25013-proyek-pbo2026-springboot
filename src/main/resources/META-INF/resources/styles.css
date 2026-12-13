@@ -111,36 +111,22 @@ vaadin-checkbox[disabled]::part(checkbox),
   outline-offset: 2px;
 }
 
-/* Indikator loading untuk tindakan yang perlu menunggu */
+/* Indikator loading: tampil hanya saat ada proses (perilaku bawaan Vaadin), warna disesuaikan tema */
 .v-loading-indicator {
-  position: fixed !important;
-  top: 0 !important;
-  left: 0 !important;
-  right: 0 !important;
-  width: 100% !important;
-  height: 4px !important;
-  background-color: #1D4ED8 !important;
-  z-index: 999999 !important;
-  pointer-events: none !important;
-  opacity: 1 !important;
-  box-shadow: 0 0 10px rgba(29, 78, 216, 0.75) !important;
-  animation: v-loading-pulse 1.2s infinite ease-in-out !important;
+  height: 4px;
+  background-color: #1D4ED8;
+  box-shadow: 0 0 10px rgba(29, 78, 216, 0.75);
+  z-index: 999999;
 }
 
 .v-loading-indicator.second {
-  background-color: #F97316 !important;
-  box-shadow: 0 0 12px rgba(249, 115, 22, 0.85) !important;
+  background-color: #F97316;
+  box-shadow: 0 0 12px rgba(249, 115, 22, 0.85);
 }
 
 .v-loading-indicator.third {
-  background-color: #DC2626 !important;
-  box-shadow: 0 0 14px rgba(220, 38, 38, 0.95) !important;
-}
-
-@keyframes v-loading-pulse {
-  0% { opacity: 0.6; }
-  50% { opacity: 1; }
-  100% { opacity: 0.6; }
+  background-color: #DC2626;
+  box-shadow: 0 0 14px rgba(220, 38, 38, 0.95);
 }
 
 @keyframes dc-rise {
